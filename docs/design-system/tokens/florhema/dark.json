@@ -1,0 +1,144 @@
+{
+  "color": {
+    "background": {
+      "$type": "color",
+      "$value": "#0a0a0a"
+    },
+    "foreground": {
+      "$type": "color",
+      "$value": "#fafafa"
+    },
+    "card": {
+      "$type": "color",
+      "$value": "#171717"
+    },
+    "card-foreground": {
+      "$type": "color",
+      "$value": "#fafafa"
+    },
+    "popover": {
+      "$type": "color",
+      "$value": "#171717"
+    },
+    "popover-foreground": {
+      "$type": "color",
+      "$value": "#fafafa"
+    },
+    "primary": {
+      "$type": "color",
+      "$value": "#e5e5e5"
+    },
+    "primary-foreground": {
+      "$type": "color",
+      "$value": "#171717"
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "#262626"
+    },
+    "secondary-foreground": {
+      "$type": "color",
+      "$value": "#fafafa"
+    },
+    "muted": {
+      "$type": "color",
+      "$value": "#262626"
+    },
+    "muted-foreground": {
+      "$type": "color",
+      "$value": "#a1a1a1"
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "#262626"
+    },
+    "accent-foreground": {
+      "$type": "color",
+      "$value": "#fafafa"
+    },
+    "destructive": {
+      "$type": "color",
+      "$value": "#ff6467"
+    },
+    "destructive-foreground": {
+      "$type": "color",
+      "$value": "#171717"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "#232323"
+    },
+    "input": {
+      "$type": "color",
+      "$value": "#2f2f2f"
+    },
+    "ring": {
+      "$type": "color",
+      "$value": "#737373"
+    },
+    "border-subtle": {
+      "$type": "color",
+      "$value": "#191919"
+    },
+    "border-strong": {
+      "$type": "color",
+      "$value": "#3b3b3b"
+    },
+    "border-focus": {
+      "$type": "color",
+      "$value": "#737373"
+    },
+    "chart-1": {
+      "$type": "color",
+      "$value": "#d4d4d4"
+    },
+    "chart-2": {
+      "$type": "color",
+      "$value": "#a1a1a1"
+    },
+    "chart-3": {
+      "$type": "color",
+      "$value": "#737373"
+    },
+    "chart-4": {
+      "$type": "color",
+      "$value": "#525252"
+    },
+    "chart-5": {
+      "$type": "color",
+      "$value": "#404040"
+    },
+    "sidebar": {
+      "$type": "color",
+      "$value": "#171717"
+    },
+    "sidebar-foreground": {
+      "$type": "color",
+      "$value": "#fafafa"
+    },
+    "sidebar-primary": {
+      "$type": "color",
+      "$value": "#e5e5e5"
+    },
+    "sidebar-primary-foreground": {
+      "$type": "color",
+      "$value": "#171717"
+    },
+    "sidebar-accent": {
+      "$type": "color",
+      "$value": "#262626"
+    },
+    "sidebar-accent-foreground": {
+      "$type": "color",
+      "$value": "#fafafa"
+    },
+    "sidebar-border": {
+      "$type": "color",
+      "$value": "#232323"
+    },
+    "sidebar-ring": {
+      "$type": "color",
+      "$value": "#737373"
+    }
+  }
+}

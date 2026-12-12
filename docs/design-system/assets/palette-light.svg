@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1226" height="776" viewBox="0 0 1226 776" role="img" aria-label="Florhema light color tokens">
+  <rect width="1226" height="776" rx="16" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="1225" height="775" rx="15.5" fill="none" stroke="#e5e5e5"/>
+  <text x="28" y="46" font-family="Inter, ui-sans-serif, system-ui" font-size="22" font-weight="600" fill="#0a0a0a">Florhema · Light palette</text>
+  <text x="28" y="70" font-family="Inter, ui-sans-serif, system-ui" font-size="12" fill="#707070">Semantic tokens · sRGB equivalents of the OKLCH values in index.css · neutral (chroma 0) + destructive</text>
+  <line x1="28" y1="82" x2="1198" y2="82" stroke="#e5e5e5"/>
+<g>
+    <rect x="28" y="102" width="36" height="36" rx="8" fill="#ffffff" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="76" y="117" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">background</text>
+    <text x="76" y="133" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#FFFFFF</text>
+  </g>
+<g>
+    <rect x="418" y="102" width="36" height="36" rx="8" fill="#0a0a0a" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="466" y="117" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">foreground</text>
+    <text x="466" y="133" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#0A0A0A</text>
+  </g>
+<g>
+    <rect x="808" y="102" width="36" height="36" rx="8" fill="#ffffff" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="856" y="117" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">card</text>
+    <text x="856" y="133" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#FFFFFF</text>
+  </g>
+<g>
+    <rect x="28" y="156" width="36" height="36" rx="8" fill="#0a0a0a" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="76" y="171" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">card-foreground</text>
+    <text x="76" y="187" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#0A0A0A</text>
+  </g>
+<g>
+    <rect x="418" y="156" width="36" height="36" rx="8" fill="#ffffff" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="466" y="171" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">popover</text>
+    <text x="466" y="187" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#FFFFFF</text>
+  </g>
+<g>
+    <rect x="808" y="156" width="36" height="36" rx="8" fill="#0a0a0a" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="856" y="171" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">popover-foreground</text>
+    <text x="856" y="187" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#0A0A0A</text>
+  </g>
+<g>
+    <rect x="28" y="210" width="36" height="36" rx="8" fill="#171717" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="76" y="225" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">primary</text>
+    <text x="76" y="241" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#171717</text>
+  </g>
+<g>
+    <rect x="418" y="210" width="36" height="36" rx="8" fill="#fafafa" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="466" y="225" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">primary-foreground</text>
+    <text x="466" y="241" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#FAFAFA</text>
+  </g>
+<g>
+    <rect x="808" y="210" width="36" height="36" rx="8" fill="#f5f5f5" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="856" y="225" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">secondary</text>
+    <text x="856" y="241" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#F5F5F5</text>
+  </g>
+<g>
+    <rect x="28" y="264" width="36" height="36" rx="8" fill="#171717" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="76" y="279" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">secondary-foreground</text>
+    <text x="76" y="295" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#171717</text>
+  </g>
+<g>
+    <rect x="418" y="264" width="36" height="36" rx="8" fill="#f5f5f5" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="466" y="279" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">muted</text>
+    <text x="466" y="295" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#F5F5F5</text>
+  </g>
+<g>
+    <rect x="808" y="264" width="36" height="36" rx="8" fill="#707070" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="856" y="279" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">muted-foreground</text>
+    <text x="856" y="295" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#707070</text>
+  </g>
+<g>
+    <rect x="28" y="318" width="36" height="36" rx="8" fill="#f5f5f5" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="76" y="333" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">accent</text>
+    <text x="76" y="349" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#F5F5F5</text>
+  </g>
+<g>
+    <rect x="418" y="318" width="36" height="36" rx="8" fill="#171717" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="466" y="333" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">accent-foreground</text>
+    <text x="466" y="349" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#171717</text>
+  </g>
+<g>
+    <rect x="808" y="318" width="36" height="36" rx="8" fill="#e7000b" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="856" y="333" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">destructive</text>
+    <text x="856" y="349" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#E7000B</text>
+  </g>
+<g>
+    <rect x="28" y="372" width="36" height="36" rx="8" fill="#fafafa" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="76" y="387" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">destructive-foreground</text>
+    <text x="76" y="403" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#FAFAFA</text>
+  </g>
+<g>
+    <rect x="418" y="372" width="36" height="36" rx="8" fill="#e5e5e5" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="466" y="387" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">border</text>
+    <text x="466" y="403" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#E5E5E5</text>
+  </g>
+<g>
+    <rect x="808" y="372" width="36" height="36" rx="8" fill="#e5e5e5" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="856" y="387" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">input</text>
+    <text x="856" y="403" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#E5E5E5</text>
+  </g>
+<g>
+    <rect x="28" y="426" width="36" height="36" rx="8" fill="#737373" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="76" y="441" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">ring</text>
+    <text x="76" y="457" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#737373</text>
+  </g>
+<g>
+    <rect x="418" y="426" width="36" height="36" rx="8" fill="#f5f5f5" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="466" y="441" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">border-subtle</text>
+    <text x="466" y="457" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#F5F5F5</text>
+  </g>
+<g>
+    <rect x="808" y="426" width="36" height="36" rx="8" fill="#d4d4d4" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="856" y="441" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">border-strong</text>
+    <text x="856" y="457" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#D4D4D4</text>
+  </g>
+<g>
+    <rect x="28" y="480" width="36" height="36" rx="8" fill="#737373" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="76" y="495" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">border-focus</text>
+    <text x="76" y="511" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#737373</text>
+  </g>
+<g>
+    <rect x="418" y="480" width="36" height="36" rx="8" fill="#262626" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="466" y="495" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">chart-1</text>
+    <text x="466" y="511" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#262626</text>
+  </g>
+<g>
+    <rect x="808" y="480" width="36" height="36" rx="8" fill="#404040" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="856" y="495" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">chart-2</text>
+    <text x="856" y="511" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#404040</text>
+  </g>
+<g>
+    <rect x="28" y="534" width="36" height="36" rx="8" fill="#525252" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="76" y="549" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">chart-3</text>
+    <text x="76" y="565" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#525252</text>
+  </g>
+<g>
+    <rect x="418" y="534" width="36" height="36" rx="8" fill="#737373" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="466" y="549" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">chart-4</text>
+    <text x="466" y="565" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#737373</text>
+  </g>
+<g>
+    <rect x="808" y="534" width="36" height="36" rx="8" fill="#d4d4d4" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="856" y="549" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">chart-5</text>
+    <text x="856" y="565" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#D4D4D4</text>
+  </g>
+<g>
+    <rect x="28" y="588" width="36" height="36" rx="8" fill="#fafafa" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="76" y="603" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">sidebar</text>
+    <text x="76" y="619" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#FAFAFA</text>
+  </g>
+<g>
+    <rect x="418" y="588" width="36" height="36" rx="8" fill="#0a0a0a" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="466" y="603" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">sidebar-foreground</text>
+    <text x="466" y="619" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#0A0A0A</text>
+  </g>
+<g>
+    <rect x="808" y="588" width="36" height="36" rx="8" fill="#171717" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="856" y="603" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">sidebar-primary</text>
+    <text x="856" y="619" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#171717</text>
+  </g>
+<g>
+    <rect x="28" y="642" width="36" height="36" rx="8" fill="#fafafa" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="76" y="657" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">sidebar-primary-foreground</text>
+    <text x="76" y="673" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#FAFAFA</text>
+  </g>
+<g>
+    <rect x="418" y="642" width="36" height="36" rx="8" fill="#f5f5f5" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="466" y="657" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">sidebar-accent</text>
+    <text x="466" y="673" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#F5F5F5</text>
+  </g>
+<g>
+    <rect x="808" y="642" width="36" height="36" rx="8" fill="#171717" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="856" y="657" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">sidebar-accent-foreground</text>
+    <text x="856" y="673" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#171717</text>
+  </g>
+<g>
+    <rect x="28" y="696" width="36" height="36" rx="8" fill="#e5e5e5" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="76" y="711" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">sidebar-border</text>
+    <text x="76" y="727" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#E5E5E5</text>
+  </g>
+<g>
+    <rect x="418" y="696" width="36" height="36" rx="8" fill="#737373" stroke="#d4d4d4" stroke-width="1"/>
+    <text x="466" y="711" font-family="Inter, ui-sans-serif, system-ui" font-size="13" font-weight="600" fill="#0a0a0a">sidebar-ring</text>
+    <text x="466" y="727" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#707070">#737373</text>
+  </g>
+</svg>
