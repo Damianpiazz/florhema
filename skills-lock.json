@@ -1,0 +1,75 @@
+{
+  "skills": {
+    "javascript-testing-patterns": {
+      "commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
+      "computedHash": "df9a91c014dd91ee65d7008cd23929cbe4b9e2087d67cdb31ebd0ab3831134af",
+      "skillPath": "plugins/javascript-typescript/skills/javascript-testing-patterns/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "open-pencil": {
+      "commit": "921437e1ed63266cf2f09513ab9e39b39fb74ef8",
+      "computedHash": "e79379fc8de3be5258ab231315fa444399109a99886e0ddcc73311adcf7d8936",
+      "skillPath": "skills/open-pencil/SKILL.md",
+      "source": "open-pencil/open-pencil",
+      "sourceType": "github"
+    },
+    "openpencil-design": {
+      "commit": "4d5d67102a1f18484cf68471ca1ebbfa202abce4",
+      "computedHash": "9eac22c1fb349440952c2fd8a21ba0e30485f07ecbdf89807d50de05bea0e3d5",
+      "skillPath": "skills/openpencil-design/SKILL.md",
+      "source": "ZSeven-W/openpencil-skill",
+      "sourceType": "github"
+    },
+    "rust-best-practices": {
+      "commit": "02e1fc572a830921a7109d34b566289d05117389",
+      "computedHash": "7e12e68aa50152eb7ba9ea1f88ca5380c846ea0175f8ab6788bb79b7faf12ca0",
+      "skillPath": "skills/rust-best-practices/SKILL.md",
+      "source": "apollographql/skills",
+      "sourceType": "github"
+    },
+    "rust-patterns": {
+      "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "computedHash": "14ef9aaa812d58a8342ac913f2c00b1564b85606e588c9a2d9a4e4ffe2e5441e",
+      "skillPath": "skills/rust-patterns/SKILL.md",
+      "source": "affaan-m/ecc",
+      "sourceType": "github"
+    },
+    "rust-testing": {
+      "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "computedHash": "4a16853504a8d9ee1af3abb29e4db9b506ddc46f5ef6bafff45193a1a1a1e520",
+      "skillPath": "skills/rust-testing/SKILL.md",
+      "source": "affaan-m/ecc",
+      "sourceType": "github"
+    },
+    "shadcn": {
+      "commit": "c666d3cf934de461faf5ebfb24717cf06ab3bbd5",
+      "computedHash": "837ecde5b9364a0fd9b8c422c00476e7b3e962d94d6380d6a203d5b6913463ed",
+      "skillPath": "skills/shadcn/SKILL.md",
+      "source": "shadcn-ui/ui",
+      "sourceType": "github"
+    },
+    "shadcn-ui": {
+      "commit": "953d8f86cb1d19517afc93350e376b56778ee73e",
+      "computedHash": "428d409f1cf74762dd6031bbdc45a3a7f6cc5e0fb4a24ca6f6ce6511939dfa2b",
+      "skillPath": "plugins/stitch-build/skills/shadcn-ui/SKILL.md",
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
+    },
+    "sqlite-best-practices": {
+      "commit": "0385ab90416b4ed6bb80bbfad69befc49114c29b",
+      "computedHash": "e13873b3fcd97a7d7eda37d5308f8aeffafa23ad3110f7011a61b4ffc5e8646a",
+      "skillPath": "SKILL.md",
+      "source": "erayack/sqlite-best-practices",
+      "sourceType": "github"
+    },
+    "tauri-v2": {
+      "commit": "35e7f7deae689e12b94f9c242b8f59efe0f66476",
+      "computedHash": "785f2858f21d8d6757c136dded755da9ebb16d292391defcb7171e445c03e77d",
+      "skillPath": ".claude/skills/tauri-v2/SKILL.md",
+      "source": "nodnarbnitram/claude-code-extensions",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
